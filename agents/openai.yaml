@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Mayank Retention Reels"
+  short_description: "Create tightly paced Hindi and Hinglish explainer videos"
+  default_prompt: "Use $mayank-retention-reels to plan and build this vertical explainer video."
